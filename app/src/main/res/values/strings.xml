@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Island</string>
+    <string name="a11y_description">Draws the Island around your front camera. It shows music, notifications, calls and charging. It does not read the screen.</string>
+</resources>
