@@ -22,4 +22,4 @@ On a Pixel 10a at 120 Hz, dropped frames in the app-to-island animation went fro
 
 Open the folder in Android Studio and run the `app` module, or use `gradlew :app:assembleDebug`. Then turn on the accessibility service and notification access in Settings.
 
-Designed and directed by Ishaan Juyal, built with Claude Code. Not affiliated with Apple. The code is shared for viewing; no licence is granted for reuse.
+Designed and directed by Ishaan Juyal, built with the help of Claude Code. Not affiliated with Apple. The code is shared for viewing; no licence is granted for reuse.
